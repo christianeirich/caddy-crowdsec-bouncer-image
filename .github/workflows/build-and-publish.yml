@@ -112,7 +112,7 @@ jobs:
 
       - name: Install Trivy scanner
         if: steps.exists.outputs.skip == 'false'
-        uses: aquasecurity/setup-trivy@v0.2.4
+        uses: aquasecurity/setup-trivy@v0.2.6
 
       - name: Scan published image with Trivy
         if: steps.exists.outputs.skip == 'false'
